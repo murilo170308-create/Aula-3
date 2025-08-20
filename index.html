@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <form action="cadastro.php" method="get">
+        <div>
+            <div>
+
+                <h1 style="font-size: 20;">CADASTRAR USUARIO</h1>
+                <fieldset>
+
+                <legend>1 Dados Pessoais:</legend>
+
+                <label for="txtnome">Nome:</label>
+                <input type="text" name="nome" id="txtnome">
+
+                <label for="txtemail">Email:</label>
+                <input type="email" name="email" id="txtemail">
+
+                <label for="txtsenha">Senha:</label>
+                <input type="password" name="senha" id="txtsenha">
+
+                <label for="txtconfirmar">Confirma senha:</label>
+                <input type="password" name="senha" id="txtconfirmar">
+
+                <input type="radio" name="idade" id="acima17" value="AcimaDe17">
+                    <label for="acima17">Acima 17</label>
+
+                    <input type="radio" name="idade" id="abaixo17" value="AbaixoOuIgual17">
+                    <label for="abaixo17">Abaixo ou igual a 17</label> 
+                </fieldset>
+                
+                <fieldset>
+                <legend>2 Perfil</legend>
+                
+                <label for="txtdescricao">Descricao</label>
+                <textarea name="" id="txtdescricao" rows="3" cols="10"></textarea>
+
+                <label for="">Perfil Trabalho</label>
+                <select name="Perfil" id="pt">
+                    <option value="Back-end-developer">Back-end-developer</option>
+                    <option value="Front-end-developer">Front-end-developer</option>
+                </select>
+
+                <label for="">Interesses:</label>
+                <input type="checkbox" name="programador" id="pgr">
+                <label for="pgr">Programador</label>
+                <input type="checkbox" name="design" id="dsg">
+                <label for="dsg">Design</label>
+                <input type="checkbox" name="analista" id="anls">
+                <label for="anls">Analista</label>
+
+                </fieldset>
+
+                <input type="submit" value="Enviar Dados">
+
+            </div>
+        </div>
+
+    </form>
+    
+</body>
+</html>
